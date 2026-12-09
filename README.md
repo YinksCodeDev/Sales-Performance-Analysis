@@ -16,7 +16,7 @@ Total Orders: 200
 Average Order Value: ₦114,825.5
 
 ## Dashboard Preview
-![YinksCode Sales Performance] (sales-dashboard.png)
+![YinksCode Sales Performance](sales-dashboard.png)
 
 ## Author
 **YinksCode**
